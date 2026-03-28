@@ -1,0 +1,20 @@
+# GE uncommitted data — not for version control
+great_expectations/uncommitted/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Data files (raw CSV and processed files are large)
+data/processed/
+# Keep data/raw/ in git if size permits; otherwise add:
+# data/raw/
+
+# IDE
+.idea/
+.vscode/
+*.DS_Store

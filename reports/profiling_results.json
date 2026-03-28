@@ -1,0 +1,91 @@
+{
+  "shape": {
+    "rows": 5100,
+    "cols": 8
+  },
+  "dtypes": {
+    "invoice_id": "object",
+    "customer_id": "object",
+    "product": "object",
+    "quantity": "object",
+    "price": "object",
+    "total_revenue": "object",
+    "country": "object",
+    "invoice_date": "object"
+  },
+  "memory_bytes": 2235147,
+  "null_counts": {
+    "invoice_id": 0,
+    "customer_id": 202,
+    "product": 0,
+    "quantity": 0,
+    "price": 0,
+    "total_revenue": 0,
+    "country": 0,
+    "invoice_date": 13
+  },
+  "null_pcts": {
+    "invoice_id": 0.0,
+    "customer_id": 3.96,
+    "product": 0.0,
+    "quantity": 0.0,
+    "price": 0.0,
+    "total_revenue": 0.0,
+    "country": 0.0,
+    "invoice_date": 0.25
+  },
+  "product_nunique": 8,
+  "product_value_counts": {
+    "Headphones": 664,
+    "Keyboard": 657,
+    "Mouse": 654,
+    "Phone": 645,
+    "Laptop": 628,
+    "Printer": 623,
+    "Monitor": 617,
+    "Tablet": 612
+  },
+  "country_nunique": 7,
+  "country_value_counts": {
+    "ecuador": 767,
+    "Peru": 740,
+    "CO": 736,
+    "Ecuador": 727,
+    "Chile": 726,
+    "colombia": 708,
+    "Colombia": 696
+  },
+  "numeric_stats": {
+    "quantity": {
+      "min": -4.0,
+      "max": 9.0,
+      "mean": 4.7765,
+      "median": 5.0,
+      "std": 2.8254
+    },
+    "price": {
+      "min": -96.6166180197216,
+      "max": 999.51,
+      "mean": 496.23,
+      "median": 497.44,
+      "std": 291.6543
+    },
+    "total_revenue": {
+      "min": -6719.28,
+      "max": 11294.13,
+      "mean": 2332.4395,
+      "median": 1850.025,
+      "std": 2184.9141
+    }
+  },
+  "duplicate_invoice_count": 1159,
+  "revenue_discrepancy_count": 148,
+  "date_format_distribution": {
+    "YYYY-MM-DD": 4909,
+    "YYYY/MM/DD": 98,
+    "DD-MM-YYYY": 78,
+    "other": 15
+  },
+  "future_date_count": 126,
+  "null_like_date_count": 13
+}

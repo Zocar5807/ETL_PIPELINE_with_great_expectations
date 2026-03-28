@@ -1,0 +1,124 @@
+{
+  "data_asset_type": null,
+  "expectation_suite_name": "retail_input_suite",
+  "expectations": [
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "customer_id"
+      },
+      "meta": {
+        "BO": "BO-3",
+        "dimension": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "invoice_date"
+      },
+      "meta": {
+        "BO": "BO-2",
+        "dimension": "Completeness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_unique",
+      "kwargs": {
+        "column": "invoice_id"
+      },
+      "meta": {
+        "BO": "BO-1",
+        "dimension": "Uniqueness"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "quantity",
+        "max_value": null,
+        "min_value": 1
+      },
+      "meta": {
+        "BO": "BO-1",
+        "dimension": "Validity"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "price",
+        "max_value": null,
+        "min_value": 0.01
+      },
+      "meta": {
+        "BO": "BO-1",
+        "dimension": "Validity"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "column": "product",
+        "value_set": [
+          "Laptop",
+          "Phone",
+          "Mouse",
+          "Headphones",
+          "Printer",
+          "Monitor",
+          "Keyboard",
+          "Tablet"
+        ]
+      },
+      "meta": {
+        "BO": "BO-3",
+        "dimension": "Validity"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "_revenue_discrepancy",
+        "max_value": 0.01,
+        "min_value": 0.0
+      },
+      "meta": {
+        "BO": "BO-1",
+        "dimension": "Accuracy"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "column": "country",
+        "value_set": [
+          "Colombia",
+          "Peru",
+          "Chile",
+          "Ecuador"
+        ]
+      },
+      "meta": {
+        "BO": "BO-3",
+        "dimension": "Consistency"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "column": "invoice_date",
+        "regex": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "meta": {
+        "BO": "BO-2",
+        "dimension": "Timeliness",
+        "note": "Range check applied in output suite only, after datetime parsing"
+      }
+    }
+  ],
+  "ge_cloud_id": null,
+  "meta": {
+    "great_expectations_version": "0.18.15"
+  }
+}
